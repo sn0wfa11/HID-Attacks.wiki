@@ -3,8 +3,11 @@
 This project was part of my creative component for a master’s degree in information assurance from Iowa State University.
 
 The following wiki pages will provide information on how to setup the Teensy 3.2 board and the included Metasploit modules.
+## Initial Setup
 ### [Prerequisites](https://github.com/jhale85446/HID-Attacks/wiki/Prerequisites)
 
+
+***
 Portions of this project were modified and expanded upon from the following HID Projects:
 * Offensive Security's "Advanced Teensy Penetration Testing Payloads Project" - Sept 2012
   * [Project Page](https://www.offensive-security.com/offsec/advanced-teensy-penetration-testing-payloads/)
