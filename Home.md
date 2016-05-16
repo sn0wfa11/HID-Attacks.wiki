@@ -1,4 +1,4 @@
-**Note: This wiki is currently under construction.** Keep checking back as more information will be posted as time allows.
+**Note: This wiki is currently under construction.** Keep checking back as more information will be posted over then next few weeks (May into June 2016).
 
 This project was part of my creative component for a master’s degree in information assurance from Iowa State University.
 
