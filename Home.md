@@ -1,4 +1,4 @@
-HID attack vectors are simply a blast to setup. 
+**Note: This wiki is currently under construction.** Keep checking back as more information will be posted as time allows.
 
 This project was part of my creative component for a master’s degree in information assurance from Iowa State University.
 
