@@ -13,7 +13,7 @@ This project was developed to be used in conjunction with the Metasploit Framewo
 The "operating" version of the Metasploit Framework will work just fine for this project, but if you are wanting to write your own modules or greatly modify the ones provided, you will want to setup the Metasploit Development Environment on your Kali or other Linux machine. The Metasploit Framework Project provides instructions for doing so at [this link.](https://github.com/rapid7/metasploit-framework/wiki/Setting-Up-a-Metasploit-Development-Environment)
 
 ## Veil-Evasion
-You will want to setup Veil-Evasion in Kali for PowerShell payload generation. Veil-Evasion is a small application that generates Meterpreter payloads that are designed to evade anti-virus programs. This project works very will with the PowerShell payloads. This is another good reason to use Kali since Veil-Evasion is included in Kali's software repo's.
+You will want to setup Veil-Evasion in Kali for PowerShell payload generation. Veil-Evasion is a small application that generates Meterpreter payloads designed to evade anti-virus programs. This project works very will with the Meterpreter Reverse HTTPS PowerShell payloads. This is another good reason to use Kali since Veil-Evasion is included in Kali's software repo's.
 
 To install:
 
