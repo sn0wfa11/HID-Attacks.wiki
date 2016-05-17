@@ -1,0 +1,1 @@
+One easy way to automate activities inside the Metasploit Framework is to use resource files. Several MSF resource files are included as part of this project.
