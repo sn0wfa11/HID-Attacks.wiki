@@ -26,5 +26,5 @@ $ sudo su
 # veil-evasion
 ```
 
-Congratuations, you are now ready to start setting up your HID attack.
+Congratuations, you are now ready move to [pre setup work](https://github.com/jhale85446/HID-Attacks/wiki/Pre-Setup-Work)
  
