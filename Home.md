@@ -6,6 +6,7 @@ The following wiki pages will provide information on how to setup the Teensy 3.2
 ## Setup
 ### [Prerequisites](https://github.com/jhale85446/HID-Attacks/wiki/Prerequisites)
 ### [Pre Setup Work](https://github.com/jhale85446/HID-Attacks/wiki/Pre-Setup-Work)
+### [Metasploit Payload Selection](https://github.com/jhale85446/HID-Attacks/wiki/Metasploit-Payload-Selection)
 
 
 ***
