@@ -21,3 +21,7 @@ The payload that I use for this project is the standard Meterpreter reverse HTTP
 For more information on the reverse HTTP and HTTPS payloads visit [this Metasploit blog post](https://community.rapid7.com/community/metasploit/blog/2011/06/29/meterpreter-httphttps-communication) by the father of MSF, HD Moore.
 
 If you have another payload that you like using feel free to do so. However, if it is not supported in Veil-Evasion, it may limit your abilities. This wiki will assume you are using the Meterpreter reverse HTTPS payload.
+
+***
+
+Now we will move on to [generating our payloads.](https://github.com/jhale85446/HID-Attacks/wiki/Payload-Generation-and-Setup)
