@@ -65,8 +65,7 @@ This will spit out several lines of HEX code. Copy and paste the HEX code only i
 
 ***
 
-That's it for this page. Next, we will move on to setting up Apache2 to host your payload.
-
+That's it for this page. Next, we will move on to [setting up Apache2](https://github.com/jhale85446/HID-Attacks/wiki/Apache2-Setup) to host your payload.
 
 
 
