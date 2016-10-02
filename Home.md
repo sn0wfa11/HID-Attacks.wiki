@@ -1,4 +1,4 @@
-**Note: This wiki is currently under construction.** Keep checking back as more information will be posted over then next few weeks (May into June 2016).
+**Note: This wiki is currently under construction.** I am currently taking the Penetration Testing with Kali Linux class from Offensive Security, so this project is on the backburner for a little bit. However, look forward to some updates in early 2017 as I start to integrate what I learned in the class into this project.
 
 This project was part of my creative component for a master’s degree in information assurance from Iowa State University.
 
